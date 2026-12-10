@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MohamedShariqS/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 | [0200-number-of-islands](https://github.com/MohamedShariqS/Leetcode/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/MohamedShariqS/Leetcode/tree/master/0994-rotting-oranges) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/MohamedShariqS/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MohamedShariqS/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 ## Manacher
 |  |
 | ------- |
@@ -105,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MohamedShariqS/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
