@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 | [0200-number-of-islands](https://github.com/MohamedShariqS/Leetcode/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MohamedShariqS/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
 | [0994-rotting-oranges](https://github.com/MohamedShariqS/Leetcode/tree/master/0994-rotting-oranges) |
@@ -135,4 +136,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/MohamedShariqS/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+## Math
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
