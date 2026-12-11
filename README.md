@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 | [0200-number-of-islands](https://github.com/MohamedShariqS/Leetcode/tree/master/0200-number-of-islands) |
+| [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
 | [0994-rotting-oranges](https://github.com/MohamedShariqS/Leetcode/tree/master/0994-rotting-oranges) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/MohamedShariqS/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MohamedShariqS/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
+| [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -111,4 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
