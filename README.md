@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/MohamedShariqS/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/MohamedShariqS/Leetcode/tree/master/0135-candy) |
 | [0200-number-of-islands](https://github.com/MohamedShariqS/Leetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MohamedShariqS/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/MohamedShariqS/Leetcode/tree/master/0135-candy) |
 ## Knapsack Problem
 |  |
 | ------- |
