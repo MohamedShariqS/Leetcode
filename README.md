@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/MohamedShariqS/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/MohamedShariqS/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0043-multiply-strings](https://github.com/MohamedShariqS/Leetcode/tree/master/0043-multiply-strings) |
 | [0151-reverse-words-in-a-string](https://github.com/MohamedShariqS/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/MohamedShariqS/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/MohamedShariqS/Leetcode/tree/master/0043-multiply-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/MohamedShariqS/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
 |  |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/MohamedShariqS/Leetcode/tree/master/0043-multiply-strings) |
 | [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
 ## Enumeration
 |  |
