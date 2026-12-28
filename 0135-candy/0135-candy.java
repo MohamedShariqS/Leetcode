@@ -11,6 +11,7 @@ class Solution {
             }
         }
 
+
         for (int i = n - 2; i >= 0; i--) {
             if (ratings[i] > ratings[i + 1]) {
                 c[i] = Math.max(c[i], c[i + 1] + 1);
