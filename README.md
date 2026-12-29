@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/MohamedShariqS/Leetcode/tree/master/0217-contains-duplicate) |
 | [0416-partition-equal-subset-sum](https://github.com/MohamedShariqS/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
+| [0879-profitable-schemes](https://github.com/MohamedShariqS/Leetcode/tree/master/0879-profitable-schemes) |
 | [0994-rotting-oranges](https://github.com/MohamedShariqS/Leetcode/tree/master/0994-rotting-oranges) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/MohamedShariqS/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 | [0416-partition-equal-subset-sum](https://github.com/MohamedShariqS/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
+| [0879-profitable-schemes](https://github.com/MohamedShariqS/Leetcode/tree/master/0879-profitable-schemes) |
 ## Manacher
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/MohamedShariqS/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
+| [0879-profitable-schemes](https://github.com/MohamedShariqS/Leetcode/tree/master/0879-profitable-schemes) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -179,4 +182,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/MohamedShariqS/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0879-profitable-schemes](https://github.com/MohamedShariqS/Leetcode/tree/master/0879-profitable-schemes) |
 <!---LeetCode Topics End-->
