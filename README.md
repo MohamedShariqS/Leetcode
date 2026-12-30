@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0043-multiply-strings](https://github.com/MohamedShariqS/Leetcode/tree/master/0043-multiply-strings) |
 | [0151-reverse-words-in-a-string](https://github.com/MohamedShariqS/Leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0516-longest-palindromic-subsequence](https://github.com/MohamedShariqS/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [3498-reverse-degree-of-a-string](https://github.com/MohamedShariqS/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/MohamedShariqS/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 | [0416-partition-equal-subset-sum](https://github.com/MohamedShariqS/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/MohamedShariqS/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/MohamedShariqS/Leetcode/tree/master/0518-coin-change-ii) |
 | [0879-profitable-schemes](https://github.com/MohamedShariqS/Leetcode/tree/master/0879-profitable-schemes) |
 ## Manacher
