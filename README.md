@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/MohamedShariqS/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0055-jump-game](https://github.com/MohamedShariqS/Leetcode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/MohamedShariqS/Leetcode/tree/master/0135-candy) |
+| [0164-maximum-gap](https://github.com/MohamedShariqS/Leetcode/tree/master/0164-maximum-gap) |
 | [0200-number-of-islands](https://github.com/MohamedShariqS/Leetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/MohamedShariqS/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MohamedShariqS/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/MohamedShariqS/Leetcode/tree/master/0164-maximum-gap) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MohamedShariqS/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/MohamedShariqS/Leetcode/tree/master/0217-contains-duplicate) |
 ## Heap (Priority Queue)
@@ -183,4 +185,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/MohamedShariqS/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0879-profitable-schemes](https://github.com/MohamedShariqS/Leetcode/tree/master/0879-profitable-schemes) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/MohamedShariqS/Leetcode/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/MohamedShariqS/Leetcode/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/MohamedShariqS/Leetcode/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
